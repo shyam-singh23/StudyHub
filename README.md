@@ -104,16 +104,6 @@ npm start
 ```
 Open [http://localhost:5000](http://localhost:5000) in your browser.
 
----
-
-## 🔑 Demo Login Accounts
-
-| Role | Email | Password | Scope |
-| :--- | :--- | :--- | :--- |
-| **CAS Student** | `aman.cas@gmail.com` | `student123` | B.Tech CSE, Semester 4 |
-| **Curriculum Admin** | `admin@cas.aktu.ac.in` | `admin123` | Full Admin Dashboard Access |
-
----
 
 ## 🗄️ Database Architecture & Extensibility
 
